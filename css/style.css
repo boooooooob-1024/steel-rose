@@ -601,9 +601,9 @@ input:focus, textarea:focus {
 .data-unit { font-size: 11px; color: var(--text-faded); display: block; margin-top: 3px; }
 
 /* ===== 个人中心 ===== */
-.profile-hero { text-align: center; padding: 32px 20px 22px; }
+.profile-hero { text-align: center; padding: 28px 20px 18px; }
 .avatar-ring {
-  width: 68px; height: 68px; margin: 0 auto 12px;
+  width: 52px; height: 52px; margin: 0 auto 10px;
   border-radius: 50%; padding: 2px;
   background: linear-gradient(135deg, var(--accent), #c4a35a, #8b7355);
 }
